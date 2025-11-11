@@ -208,7 +208,7 @@ body::after {
 
 /* ===== Sections ===== */
 .section {
-  padding: 100px 8%;
+  padding: 60px 8%; /* reduced from 100px to 60px */
   text-align: center;
 }
 
@@ -241,7 +241,7 @@ body::after {
   display: flex;
   flex-wrap: wrap;
   gap: 25px;
-  margin-top: 40px;
+  margin-top: 15px; /* reduced from 40px */
   justify-content: center;
 }
 
